@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Remittance Cost Report 2026: Crypto vs Traditional Remittance Costs by Corridor"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "ChainGain (Apex Digital Media LLC)"
+    website: "https://chaingain.io"
+url: "https://chaingain.io/remittance-cost-report-2026/"
+repository-code: "https://github.com/apex-digital-media/remittance-cost-report-2026"
+license: CC-BY-4.0
+date-released: "2026-05-30"
+keywords:
+  - remittance costs
+  - crypto remittance
+  - stablecoin
+  - USDT
+  - USDC
+  - cross-border payments
+  - financial inclusion
